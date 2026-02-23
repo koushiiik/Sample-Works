@@ -1,0 +1,26 @@
+============================================================
+CLEANED TEXT:
+john doe john email.com 555-1234 summary experienced software developer with 3 years of experience. skills python java html css react rest api git docker experience software developer at xyz corp - built web applications using flask and django - designed and implemented rest apis - worked with sql d
+============================================================
+
+--- BACKEND ROLE ANALYSIS ---
+
+MATCHED (6):
+  + python                          [keyword] score=100
+  + java                            [keyword] score=100
+  + flask                           [keyword] score=100
+  + django                          [keyword] score=100
+  + rest api                        [keyword] score=100
+  + sql                             [keyword] score=100
+
+MISSING (6):
+  - node.js                         [   none] score=0
+  - spring boot                     [   none] score=46.666666666666664
+  - database design                 [   none] score=70.58823529411764
+  - authentication                  [   none] score=0
+  - jwt                             [   none] score=0
+  - server development              [   none] score=66.66666666666667
+
+--- EXPECTED ---
+Should MATCH: python, java, flask, django, rest api, sql
+Should MISS:  node.js, spring boot, authentication, jwt, server development, database design

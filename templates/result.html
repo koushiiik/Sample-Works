@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" sizes="32x32" href="../static/favicon.png">
+    <title>zCV | Analysis Results</title>
+    <link rel="stylesheet" href="../static/style.css">
+    <link rel="stylesheet" href="../static/result.css">
+</head>
+<body>
+
+    <!-- ── Navbar ────────────────────────────────────────── -->
+    <nav>
+        <a href="/" style="text-decoration:none"><span id="logo">zCV</span></a>
+        <ul class="nav-links">
+            <li><a href="/">← Upload New</a></li>
+        </ul>
+    </nav>
+
+    <!-- ── Results Container ─────────────────────────────── -->
+    <div class="results-page">
+        <div class="results-container">
+
+            <!-- Header -->
+            <div class="results-header">
+                <h1 class="results-title">Analysis Report</h1>
+                <p class="results-role">Target Role: <strong>{{ role_title }}</strong></p>
+            </div>
+
+            <!-- ── Score Cards ───────────────────────────── -->
+            <div class="score-cards">
+
+                <!-- Grade -->
+                <div class="score-card grade-card">
+                    <span class="score-label">Grade</span>
+                    <span class="score-value grade-value">{{ scores.grade }}</span>
+                    <span class="score-sublabel">{{ scores.verdict }}</span>
+                </div>
+
+                <!-- Skill Coverage -->
+                <div class="score-card">
+                    <span class="score-label">Skill Coverage</span>
+                    <div class="ring-container">
+                        <svg class="ring" viewBox="0 0 120 120">
+                            <circle class="ring-bg" cx="60" cy="60" r="50"/>
+                            <circle class="ring-fill coverage-ring" cx="60" cy="60" r="50"
+                                style="--pct: {{ scores.skill_coverage }};"/>
+                        </svg>
+                        <span class="ring-text">{{ scores.skill_coverage }}%</span>
+                    </div>
+                    <span class="score-sublabel">{{ scores.matched_count }} / {{ scores.total_count }} skills</span>
+                </div>
+
+                <!-- Role Match -->
+                <div class="score-card">
+                    <span class="score-label">Role Match</span>
+                    <div class="ring-container">
+                        <svg class="ring" viewBox="0 0 120 120">
+                            <circle class="ring-bg" cx="60" cy="60" r="50"/>
+                            <circle class="ring-fill match-ring" cx="60" cy="60" r="50"
+                                style="--pct: {{ scores.role_match_score }};"/>
+                        </svg>
+                        <span class="ring-text">{{ scores.role_match_score }}%</span>
+                    </div>
+                    <span class="score-sublabel">AI Similarity</span>
+                </div>
+
+                <!-- Confidence -->
+                <div class="score-card">
+                    <span class="score-label">Confidence</span>
+                    <div class="ring-container">
+                        <svg class="ring" viewBox="0 0 120 120">
+                            <circle class="ring-bg" cx="60" cy="60" r="50"/>
+                            <circle class="ring-fill confidence-ring" cx="60" cy="60" r="50"
+                                style="--pct: {{ scores.confidence_score }};"/>
+                        </svg>
+                        <span class="ring-text">{{ scores.confidence_score }}%</span>
+                    </div>
+                    <span class="score-sublabel">Overall Score</span>
+                </div>
+            </div>
+
+            <!-- ── Skills Breakdown ──────────────────────── -->
+            <div class="skills-section">
+
+                <!-- Matched Skills -->
+                <div class="skill-group matched-group">
+                    <h2 class="section-heading">
+                        <span class="heading-icon">✔</span>
+                        Matched Skills
+                        <span class="skill-count">{{ matched | length }}</span>
+                    </h2>
+                    <div class="skill-tags">
+                        {% for skill in matched %}
+                        <span class="tag tag-matched"
+                              title="{{ match_details[skill].method | capitalize }} match · Score: {{ match_details[skill].score }}">
+                            {% if match_details[skill].method == 'keyword' %}🎯{% else %}🔍{% endif %}
+                            {{ skill }}
+                        </span>
+                        {% endfor %}
+                        {% if matched | length == 0 %}
+                        <p class="empty-state">No skills matched.</p>
+                        {% endif %}
+                    </div>
+                </div>
+
+                <!-- Missing Skills -->
+                <div class="skill-group missing-group">
+                    <h2 class="section-heading">
+                        <span class="heading-icon">✘</span>
+                        Missing Skills
+                        <span class="skill-count">{{ missing | length }}</span>
+                    </h2>
+                    <div class="skill-tags">
+                        {% for skill in missing %}
+                        <span class="tag tag-missing">{{ skill }}</span>
+                        {% endfor %}
+                        {% if missing | length == 0 %}
+                        <p class="empty-state">No skills missing — great coverage!</p>
+                        {% endif %}
+                    </div>
+                </div>
+            </div>
+
+            <!-- ── Suggestions ───────────────────────────── -->
+            <div class="suggestions-section">
+                <h2 class="section-heading">
+                    <span class="heading-icon">💡</span>
+                    Suggestions
+                </h2>
+                <ul class="suggestion-list">
+                    {% for suggestion in suggestions %}
+                    <li>{{ suggestion }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+
+            <!-- ── Action Button ─────────────────────────── -->
+            <div class="action-bar">
+                <a href="/" class="btn-primary">Analyse Another Resume</a>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>

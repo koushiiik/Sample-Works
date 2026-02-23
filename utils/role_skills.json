@@ -1,0 +1,218 @@
+{
+  "software": {
+    "title": "Software Developer",
+    "description": "A software developer who designs, develops, tests, and maintains software applications. Proficient in programming languages, algorithms, data structures, and software engineering best practices including version control and debugging.",
+    "skills": [
+      "data structures",
+      "algorithms",
+      "object oriented programming",
+      "problem solving",
+      "system design",
+      "python",
+      "java",
+      "c++",
+      "javascript",
+      "git",
+      "debugging",
+      "software development lifecycle"
+    ]
+  },
+
+  "frontend": {
+    "title": "Frontend Developer",
+    "description": "A frontend developer who builds user-facing web interfaces using HTML, CSS, and JavaScript frameworks. Expert in responsive design, component-based architecture, API integration, and browser debugging tools.",
+    "skills": [
+      "html",
+      "css",
+      "javascript",
+      "react",
+      "angular",
+      "vue",
+      "responsive design",
+      "flexbox",
+      "css grid",
+      "api integration",
+      "browser debugging",
+      "ui development"
+    ]
+  },
+
+  "backend": {
+    "title": "Backend Developer",
+    "description": "A backend developer who builds server-side applications, RESTful APIs, and manages databases. Experienced with frameworks like Flask, Django, and Spring Boot, and handles authentication, security, and scalable server architecture.",
+    "skills": [
+      "python",
+      "java",
+      "node.js",
+      "flask",
+      "django",
+      "spring boot",
+      "rest api",
+      "database design",
+      "sql",
+      "authentication",
+      "jwt",
+      "server development"
+    ]
+  },
+
+  "full-stack": {
+    "title": "Full Stack Developer",
+    "description": "A full stack developer who works across both frontend and backend, building complete web applications from user interfaces to server logic and database integration. Skilled in deployment, version control, and end-to-end web development.",
+    "skills": [
+      "html",
+      "css",
+      "javascript",
+      "react",
+      "node.js",
+      "flask",
+      "django",
+      "rest api",
+      "database integration",
+      "deployment",
+      "git",
+      "web development"
+    ]
+  },
+
+  "ml": {
+    "title": "Machine Learning Engineer",
+    "description": "A machine learning engineer who designs, trains, and deploys ML models. Proficient in deep learning frameworks, feature engineering, model evaluation, and data preprocessing with a strong foundation in statistics and mathematics.",
+    "skills": [
+      "python",
+      "machine learning",
+      "deep learning",
+      "neural networks",
+      "pytorch",
+      "tensorflow",
+      "scikit-learn",
+      "feature engineering",
+      "model training",
+      "model evaluation",
+      "data preprocessing",
+      "statistics"
+    ]
+  },
+
+  "data-scientist": {
+    "title": "Data Scientist",
+    "description": "A data scientist who analyzes complex datasets to extract insights and build predictive models. Skilled in statistical analysis, data visualization, hypothesis testing, and machine learning with tools like pandas, numpy, and matplotlib.",
+    "skills": [
+      "python",
+      "statistics",
+      "data analysis",
+      "pandas",
+      "numpy",
+      "matplotlib",
+      "seaborn",
+      "machine learning",
+      "data visualization",
+      "hypothesis testing",
+      "sql",
+      "data cleaning"
+    ]
+  },
+
+  "ai": {
+    "title": "AI Engineer",
+    "description": "An AI engineer who builds intelligent systems using machine learning, deep learning, NLP, and computer vision. Expert in transformer architectures, model optimization, and deploying AI solutions at scale.",
+    "skills": [
+      "python",
+      "machine learning",
+      "deep learning",
+      "transformers",
+      "natural language processing",
+      "computer vision",
+      "pytorch",
+      "tensorflow",
+      "model optimization",
+      "ai deployment",
+      "neural networks"
+    ]
+  },
+
+  "devops": {
+    "title": "DevOps Engineer",
+    "description": "A DevOps engineer who bridges development and operations, automating CI/CD pipelines, managing containerized deployments, and maintaining cloud infrastructure with a focus on reliability, monitoring, and scalability.",
+    "skills": [
+      "docker",
+      "kubernetes",
+      "ci/cd",
+      "jenkins",
+      "github actions",
+      "linux",
+      "aws",
+      "azure",
+      "gcp",
+      "infrastructure as code",
+      "monitoring",
+      "networking"
+    ]
+  },
+
+  "cybersecurity": {
+    "title": "Cybersecurity Engineer",
+    "description": "A cybersecurity engineer who protects systems and networks from threats through penetration testing, vulnerability assessments, and security auditing. Skilled in cryptography, incident response, and security tools like Wireshark and Metasploit.",
+    "skills": [
+      "network security",
+      "cryptography",
+      "penetration testing",
+      "vulnerability assessment",
+      "owasp",
+      "ethical hacking",
+      "incident response",
+      "security auditing",
+      "wireshark",
+      "metasploit"
+    ]
+  },
+
+  "data-engineer": {
+    "title": "Data Engineer",
+    "description": "A data engineer who builds and maintains scalable data pipelines and infrastructure. Proficient in ETL processes, data warehousing, big data technologies like Spark and Kafka, and cloud data platforms.",
+    "skills": [
+      "python",
+      "sql",
+      "etl pipelines",
+      "data warehousing",
+      "hadoop",
+      "spark",
+      "kafka",
+      "data modeling",
+      "big data",
+      "cloud data platforms"
+    ]
+  },
+
+  "android": {
+    "title": "Android Developer",
+    "description": "An Android developer who builds mobile applications for the Android platform using Kotlin and Java. Experienced with Android SDK, Firebase, MVVM architecture, and creating responsive mobile user interfaces.",
+    "skills": [
+      "kotlin",
+      "java",
+      "android sdk",
+      "android studio",
+      "xml layouts",
+      "firebase",
+      "rest api integration",
+      "mvvm architecture",
+      "mobile ui development"
+    ]
+  },
+
+  "ios": {
+    "title": "iOS Developer",
+    "description": "An iOS developer who builds applications for Apple devices using Swift and SwiftUI. Proficient in Xcode, UIKit, Core Data, REST API integration, and mobile architecture patterns for iOS development.",
+    "skills": [
+      "swift",
+      "objective-c",
+      "xcode",
+      "swiftui",
+      "uikit",
+      "rest api integration",
+      "ios development",
+      "mobile architecture",
+      "core data"
+    ]
+  }
+}
